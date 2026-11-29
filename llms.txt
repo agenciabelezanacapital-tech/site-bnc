@@ -234,3 +234,5 @@ O Blog BNC reúne conteúdo educativo sobre captação, conversão e gestão par
 - [QR code de avaliação do Google: como criar e onde colocar no salão](https://www.belezanacapital.com.br/blog/qr-code-avaliacao-google-salao/): Aprenda a obter o QR code de avaliação do Google, testar o material impresso e escolher onde colocá-lo no salão sem pressionar o cliente.
 
 - [UTM nos links do salão: como criar e conferir a marcação de campanhas](https://www.belezanacapital.com.br/blog/utm-links-campanhas-salao/): Veja como organizar UTMs nos links de campanhas do salão, padronizar nomes e testar o destino antes de divulgar, sem confundir visita com agendamento.
+
+- [Histórico de alterações do Google Ads: como conferir o que mudou nas campanhas do salão](https://www.belezanacapital.com.br/blog/historico-alteracoes-google-ads-salao/): Saiba consultar o histórico de alterações do Google Ads, organizar as mudanças da campanha e conversar com a agência sem confundir sequência com causa.
