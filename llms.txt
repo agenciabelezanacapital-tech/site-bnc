@@ -236,3 +236,5 @@ O Blog BNC reúne conteúdo educativo sobre captação, conversão e gestão par
 - [UTM nos links do salão: como criar e conferir a marcação de campanhas](https://www.belezanacapital.com.br/blog/utm-links-campanhas-salao/): Veja como organizar UTMs nos links de campanhas do salão, padronizar nomes e testar o destino antes de divulgar, sem confundir visita com agendamento.
 
 - [Histórico de alterações do Google Ads: como conferir o que mudou nas campanhas do salão](https://www.belezanacapital.com.br/blog/historico-alteracoes-google-ads-salao/): Saiba consultar o histórico de alterações do Google Ads, organizar as mudanças da campanha e conversar com a agência sem confundir sequência com causa.
+
+- [Avaliação de Local Guide vale mais no Google? O que o salão precisa saber](https://www.belezanacapital.com.br/blog/local-guide-avaliacao-google-salao/): Entenda o que o selo Local Guide significa, por que seus pontos não comprovam peso maior no ranking e como avaliar promessas de reputação para o salão.
