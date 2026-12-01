@@ -238,3 +238,5 @@ O Blog BNC reúne conteúdo educativo sobre captação, conversão e gestão par
 - [Histórico de alterações do Google Ads: como conferir o que mudou nas campanhas do salão](https://www.belezanacapital.com.br/blog/historico-alteracoes-google-ads-salao/): Saiba consultar o histórico de alterações do Google Ads, organizar as mudanças da campanha e conversar com a agência sem confundir sequência com causa.
 
 - [Avaliação de Local Guide vale mais no Google? O que o salão precisa saber](https://www.belezanacapital.com.br/blog/local-guide-avaliacao-google-salao/): Entenda o que o selo Local Guide significa, por que seus pontos não comprovam peso maior no ranking e como avaliar promessas de reputação para o salão.
+
+- [Horários dos anúncios no Google Ads: como programar as campanhas do salão](https://www.belezanacapital.com.br/blog/programacao-horarios-google-ads-salao/): Veja como escolher os horários dos anúncios do salão, conferir o fuso da conta e avaliar contatos fora do expediente antes de limitar as campanhas.
