@@ -2,6 +2,11 @@
   "timezone": "America/Sao_Paulo",
   "source_description": "Horário do status Vercel success do primeiro deploy de produção que incluiu o artigo. Publicações agendadas usam o deploy de main, nunca o preview.",
   "articles": {
+    "responder-avaliacao-positiva-salao": {
+      "published_at": "2026-12-02T11:43:50Z",
+      "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/BEN739WCFeALDGae37mhHDf39Vch",
+      "commit": "1d91bc56e75cbc43ddf89d2238ffbf1ca8e7df4c"
+    },
     "programacao-horarios-google-ads-salao": {
       "published_at": "2026-12-01T11:42:53Z",
       "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/GCF44aX9rWuVKaq96XJeCQgk4UKQ",
