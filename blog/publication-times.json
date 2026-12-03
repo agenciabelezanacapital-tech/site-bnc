@@ -2,6 +2,11 @@
   "timezone": "America/Sao_Paulo",
   "source_description": "Horário do status Vercel success do primeiro deploy de produção que incluiu o artigo. Publicações agendadas usam o deploy de main, nunca o preview.",
   "articles": {
+    "diagnostico-visualizacao-anuncios-google-ads-salao": {
+      "published_at": "2026-12-03T11:25:29Z",
+      "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/6N6ujkq7KQZozqEggwCfhFnU2QJX",
+      "commit": "66b3cef67e27b7d81dc6d9a856edcf1ac51188a1"
+    },
     "responder-avaliacao-positiva-salao": {
       "published_at": "2026-12-02T11:43:50Z",
       "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/BEN739WCFeALDGae37mhHDf39Vch",
