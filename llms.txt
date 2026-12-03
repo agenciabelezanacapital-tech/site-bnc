@@ -242,3 +242,5 @@ O Blog BNC reúne conteúdo educativo sobre captação, conversão e gestão par
 - [Horários dos anúncios no Google Ads: como programar as campanhas do salão](https://www.belezanacapital.com.br/blog/programacao-horarios-google-ads-salao/): Veja como escolher os horários dos anúncios do salão, conferir o fuso da conta e avaliar contatos fora do expediente antes de limitar as campanhas.
 
 - [Como responder avaliações positivas do salão no Google: modelos para adaptar](https://www.belezanacapital.com.br/blog/responder-avaliacao-positiva-salao/): Veja como agradecer avaliações positivas do salão com respostas específicas, sem propaganda repetitiva, promessas ou exposição de dados do cliente.
+
+- [Não vejo o anúncio do salão no Google: como usar a ferramenta de diagnóstico](https://www.belezanacapital.com.br/blog/diagnostico-visualizacao-anuncios-google-ads-salao/): Aprenda a conferir a exibição dos anúncios do salão com a ferramenta do Google Ads e organizar a investigação com a agência sem depender de buscas pessoais.
