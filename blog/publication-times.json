@@ -2,6 +2,11 @@
   "timezone": "America/Sao_Paulo",
   "source_description": "Horário do status Vercel success do primeiro deploy de produção que incluiu o artigo. Publicações agendadas usam o deploy de main, nunca o preview.",
   "articles": {
+    "mudanca-endereco-avaliacoes-google-salao": {
+      "published_at": "2026-12-04T11:45:54Z",
+      "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/9Gw96KJbsGRPoCUk4eDVZkMJbKVm",
+      "commit": "6cf57172222ad48162687e92e5e8fb7b2d494b29"
+    },
     "diagnostico-visualizacao-anuncios-google-ads-salao": {
       "published_at": "2026-12-03T11:25:29Z",
       "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/6N6ujkq7KQZozqEggwCfhFnU2QJX",
