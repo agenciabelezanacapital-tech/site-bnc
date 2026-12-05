@@ -245,3 +245,4 @@ O Blog BNC reúne conteúdo educativo sobre captação, conversão e gestão par
 
 - [Não vejo o anúncio do salão no Google: como usar a ferramenta de diagnóstico](https://www.belezanacapital.com.br/blog/diagnostico-visualizacao-anuncios-google-ads-salao/): Aprenda a conferir a exibição dos anúncios do salão com a ferramenta do Google Ads e organizar a investigação com a agência sem depender de buscas pessoais.
 - [O salão mudou de endereço: o que acontece com as avaliações no Google?](https://www.belezanacapital.com.br/blog/mudanca-endereco-avaliacoes-google-salao/): Veja como atualizar o endereço do salão no Google, conferir as avaliações e organizar a mudança sem criar um perfil duplicado.
+- [Sitelinks no Google Ads do salão: como escolher links úteis para os anúncios](https://www.belezanacapital.com.br/blog/sitelinks-google-ads-salao/): Organize os sitelinks dos anúncios do salão com exemplos de textos, páginas de destino e um checklist para revisar com a agência.
