@@ -2,6 +2,11 @@
   "timezone": "America/Sao_Paulo",
   "source_description": "Horário do status Vercel success do primeiro deploy de produção que incluiu o artigo. Publicações agendadas usam o deploy de main, nunca o preview.",
   "articles": {
+    "nota-google-nao-muda-avaliacoes-salao": {
+      "published_at": "2026-12-07T11:26:59Z",
+      "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/D4jyai2PkLcEjgPveXXCxZjpfU3L",
+      "commit": "19b4441fca527970bec13cc992fdb7ae7535ba5b"
+    },
     "parceiros-pesquisa-google-ads-salao": {
       "published_at": "2026-12-06T11:10:15Z",
       "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/WGUTdFKUPhvNvGMZHs5XZF6a8UbQ",
