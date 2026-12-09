@@ -369,6 +369,16 @@
     })(window, document, "clarity", "script", "yr5906jrg2");
   </script>
   <script src="/js/radar.js" defer></script>
+  <style>
+    .home-raiox{padding:2.25rem 0 3.25rem}
+    .home-raiox-card{display:flex;align-items:center;justify-content:space-between;gap:2rem;background:#181615;border:1px solid rgba(215,174,105,.25);border-radius:16px;padding:clamp(1.35rem,4vw,2.5rem)}
+    .home-raiox-card h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;margin:.55rem 0 .65rem}
+    .home-raiox-card p{max-width:60ch;color:#c1b9b0;margin:0}
+    .home-raiox-card .home-raiox-meta{margin-top:.85rem}
+    .home-raiox-meta strong{color:var(--gold-light,#e5be82)}
+    .home-raiox-card .btn{flex:none;text-align:center}
+    @media(max-width:700px){.home-raiox-card{align-items:flex-start;flex-direction:column;gap:1rem}}
+  </style>
 </head>
 
 <body>
@@ -392,7 +402,6 @@
           <li><a href="#metodo">O Método</a></li>
           <li><a href="#cases">Cases</a></li>
           <li><a href="/diagnostico/">Diagnóstico</a></li>
-          <li><a href="/raio-x/">Raio-X</a></li>
           <li><a href="#consultoria">Consultoria</a></li>
           <li><a href="/blog/">Blog</a></li>
         </ul>
@@ -407,7 +416,7 @@
           <a href="/es/" class="lang-opt lang-flag-es" hreflang="es" title="Español" aria-label="Versión en español"></a>
         </div>
         <!-- ✅ CONVERSÃO 1: Header -->
-        <a href="/raio-x/" class="btn btn-primary" aria-label="Ver o Raio-X de presenca digital">Conhecer o Raio-X</a>
+        <a href="/diagnostico/" class="btn btn-primary" aria-label="Falar com a equipe da BNC">Falar com a BNC</a>
       </div>
 
       <!-- Hambúrguer mobile -->
@@ -427,7 +436,6 @@
       <li><a href="#metodo">O Método</a></li>
       <li><a href="#cases">Cases</a></li>
       <li><a href="/diagnostico/">Diagnóstico</a></li>
-          <li><a href="/raio-x/">Raio-X</a></li>
       <li><a href="#consultoria">Consultoria</a></li>
       <li><a href="/blog/">Blog</a></li>
     </ul>
@@ -439,9 +447,7 @@
     <a href="/es/" class="lang-opt lang-flag-es" hreflang="es" title="Español" aria-label="Versión en español"></a>
   </div>
   <!-- ✅ CONVERSÃO 2: Menu mobile -->
-  <a href="/raio-x/" class="btn btn-primary">
-    Conhecer o Raio-X
-  </a>
+  <a href="/diagnostico/" class="btn btn-primary">Falar com a BNC</a>
 </div>
 
 
@@ -476,20 +482,13 @@
       </p>
 
       <p class="hero-support fade-in-up" style="--i:3">
-        O Raio-X custa R$ 147 e fica pronto em até 48 horas. Prefere conversar antes? Responda o formulário rápido e a equipe te chama no WhatsApp.
+        Responda ao formulário rápido e a equipe te chama no WhatsApp.
       </p>
 
       <div class="hero-cta fade-in-up" style="--i:4" data-secao="hero">
-        <!-- CONVERSAO 3: Hero. O botao principal leva ao Raio-X, que e o produto
-             pago. O segundo leva ao formulario, que faz a triagem antes de abrir
-             o WhatsApp. Quem nao quer preencher nada usa o botao flutuante. -->
-        <a href="/raio-x/"
-           class="btn btn-primary btn-lg"
-           aria-label="Ver o Raio-X de presenca digital do salao">
-          Conhecer o Raio-X do meu salão
-        </a>
+        <!-- Conversão principal: conversa com a BNC pelo formulário existente. -->
         <a href="/diagnostico/"
-           class="btn btn-outline btn-lg"
+           class="btn btn-primary btn-lg"
            aria-label="Falar com a equipe da BNC">
           Falar com a BNC
         </a>
@@ -1302,6 +1301,21 @@
 <!-- ══════════════════════════════════════════════════════════
      BLOG BNC
      ══════════════════════════════════════════════════════════ -->
+<!-- Serviço avulso: separado da chamada principal da agência -->
+<section class="home-raiox" id="raio-x-digital" aria-labelledby="home-raiox-heading">
+  <div class="container">
+    <div class="home-raiox-card">
+      <div>
+        <span class="section-label">Serviço avulso · Pago</span>
+        <h2 id="home-raiox-heading">Raio-X de Presença Digital</h2>
+        <p>Veja como seu salão aparece no Google Maps, como ele se compara com os concorrentes e o que vale corrigir primeiro. É um serviço à parte do formulário gratuito para falar com a BNC.</p>
+        <p class="home-raiox-meta"><strong>R$ 147</strong> · Entrega em até 48 horas</p>
+      </div>
+      <a href="/raio-x/" class="btn btn-outline">Conhecer o Raio-X</a>
+    </div>
+  </div>
+</section>
+
 <section class="home-blog" id="blog" aria-labelledby="home-blog-heading">
   <div class="container">
     <div class="home-blog-head fade-in-up">
