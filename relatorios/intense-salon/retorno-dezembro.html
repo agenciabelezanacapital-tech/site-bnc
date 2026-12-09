@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0D0D0D">
+<title>Retorno de clientes em dezembro · Intense Salon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0D0D0D; --card:#1A1A1A; --border:#2A2A2A;
+  --gold:#C9A96E; --gold-light:#E8C99A;
+  --white:#FFFFFF; --muted:#9A9A9A;
+  --green:#5FBF7F; --amber:#E0A83D; --red:#D9534F;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--bg);color:var(--white);font-family:'Poppins',sans-serif;font-weight:300;line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left))}
+section{padding:52px 0;border-bottom:1px solid var(--border)}
+.label{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:14px;display:block}
+h1{font-size:clamp(28px,7.4vw,44px);font-weight:200;line-height:1.18;letter-spacing:-.02em}
+h2{font-size:clamp(22px,6vw,30px);font-weight:200;line-height:1.25;margin-bottom:12px}
+h4{font-size:15px;font-weight:500;color:var(--white);margin-bottom:2px}
+p{color:var(--muted);font-size:15px}
+strong{color:var(--white);font-weight:500}
+em{color:var(--gold-light);font-style:normal;font-weight:400}
+
+.hero{padding:56px 0 48px;border-bottom:1px solid var(--border);background:
+  radial-gradient(700px 320px at 10% -10%, rgba(201,169,110,.13), transparent 65%),
+  linear-gradient(180deg,#111 0%, var(--bg) 100%)}
+.brandbar{display:flex;align-items:center;gap:12px;margin-bottom:34px}
+.brandbar .dot{width:7px;height:7px;background:var(--gold);border-radius:50%;flex:none}
+.brandbar span{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
+.hero h1 em{color:var(--gold)}
+.hero .sub{margin-top:20px;font-size:15.5px}
+.metaline{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
+.pill{border:1px solid var(--border);background:rgba(255,255,255,.02);border-radius:999px;padding:6px 14px;font-size:12px;color:var(--muted)}
+
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.kpi{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 16px}
+.kpi .n{font-size:32px;font-weight:200;color:var(--gold);line-height:1;white-space:nowrap}
+.kpi .t{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--white);margin-top:10px;font-weight:500}
+.kpi .s{font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.45}
+.kpi .bar{height:3px;background:#232323;border-radius:2px;margin-top:12px;overflow:hidden}
+.kpi .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-light))}
+
+.callout{border-left:2px solid var(--gold);background:linear-gradient(90deg,rgba(201,169,110,.08),transparent);padding:18px 20px;border-radius:0 12px 12px 0;margin-top:22px}
+.callout p{color:#d6d6d6;font-size:14.5px}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 18px;margin-top:18px}
+.card .idx{font-size:10.5px;letter-spacing:.2em;color:var(--gold);font-weight:500;margin-bottom:14px;display:block;text-transform:uppercase}
+
+/* agenda */
+.ag{display:grid;grid-template-columns:54px 1fr 112px;align-items:center;gap:10px;padding:5px 0}
+.ag .d{font-size:14px;color:var(--white);font-variant-numeric:tabular-nums}
+.ag .d small{font-size:11px;color:var(--muted)}
+.trk{height:12px;background:#202020;border-radius:6px;overflow:hidden}
+.trk i{display:block;height:100%;border-radius:6px;background:#4A4A4A}
+.ag.free .trk i{background:var(--green)}
+.ag.free .d{color:var(--green)}
+.ag .v{font-size:13px;color:var(--white);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ag .v em{color:var(--green);font-weight:400}
+.ag.off .v{color:#5E5E5E}
+.ag.off .d{color:#5E5E5E}
+.ag.off .trk{background:repeating-linear-gradient(135deg,#1c1c1c 0 6px,#161616 6px 12px)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:12px;color:var(--muted)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:#4A4A4A}
+.legend .g::before{background:var(--green)}
+.legend .o::before{background:#202020;border:1px solid #333}
+
+/* barras horizontais */
+.hb{margin-top:12px}
+.hb:first-of-type{margin-top:0}
+.hl{display:flex;justify-content:space-between;gap:12px;font-size:14px;margin-bottom:6px}
+.hl span{color:var(--white)}
+.hl b{font-weight:400;color:var(--gold);font-variant-numeric:tabular-nums}
+.hb .trk i{background:linear-gradient(90deg,var(--gold),var(--gold-light))}
+
+/* mensagens */
+.msg{background:#122318;border:1px solid #1E3A28;border-radius:16px 16px 16px 4px;padding:16px 16px 12px;margin-top:10px}
+.msg p{color:#E4EDE6;font-size:14.5px;line-height:1.6}
+.msg .who{font-size:11px;color:var(--green);letter-spacing:.06em;margin-top:8px;text-align:right}
+.tag{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.note{font-size:13px;margin-top:14px}
+
+/* lotes */
+.lote{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid #1F1F1F}
+.lote:last-child{border-bottom:none}
+.ln{font-size:28px;font-weight:200;color:#3A3A3A;line-height:1}
+.lote p{font-size:13.5px}
+.lote .dias{color:var(--gold-light);font-size:13px;margin-top:2px}
+
+/* aprovação */
+.check{display:grid;grid-template-columns:26px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #1F1F1F}
+.check:last-of-type{border-bottom:none}
+.box{width:22px;height:22px;border:1.5px solid var(--gold);border-radius:6px;margin-top:2px}
+.check p{font-size:14px}
+.cta{margin-top:24px;background:linear-gradient(135deg,rgba(201,169,110,.16),rgba(201,169,110,.04));border:1px solid rgba(201,169,110,.4);border-radius:16px;padding:22px 20px;text-align:center}
+.cta h3{font-size:19px;font-weight:400;color:var(--white);margin-bottom:6px}
+.cta p{font-size:14px}
+
+.days{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.day{border:1px solid rgba(95,191,127,.35);background:rgba(95,191,127,.08);color:var(--white);border-radius:12px;padding:10px 14px;font-size:14px;line-height:1.3}
+.day small{display:block;color:var(--green);font-size:11.5px}
+.mh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.mh b{font-weight:400;color:var(--gold);font-size:13px;white-space:nowrap}
+.dia{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid #1F1F1F;align-items:baseline}
+.dia:last-child{border-bottom:none}
+.dia .k{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.dia p{font-size:14px}
+.dia p strong{font-weight:500}
+.steps{margin-top:6px}
+.cta .opt{display:grid;gap:8px;margin-top:14px;text-align:left}
+.cta .opt div{background:rgba(0,0,0,.25);border:1px solid var(--border);border-radius:10px;padding:10px 14px;font-size:14px;color:var(--white)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:4px}
+.cal-h{text-align:center;font-size:11px;letter-spacing:.1em;color:var(--muted);padding-bottom:4px}
+.cal-c{aspect-ratio:1/1.08;border-radius:10px;padding:6px 4px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;background:#161616;border:1px solid #222}
+.cal-c b{font-weight:500;font-size:14px;color:var(--white);line-height:1}
+.cal-c span{font-size:11px;line-height:1.1;color:var(--muted);text-align:center;white-space:nowrap}
+.cal-c.pad{background:none;border:none}
+.cal-c.past{opacity:.35}
+.cal-c.past b{color:var(--muted)}
+.cal-c.closed,.cal-c.folga{background:repeating-linear-gradient(135deg,#171717 0 5px,#121212 5px 10px)}
+.cal-c.closed b,.cal-c.folga b{color:#666}
+.cal-c.l1{background:rgba(95,191,127,.10);border-color:rgba(95,191,127,.18)}
+.cal-c.l2{background:rgba(95,191,127,.22);border-color:rgba(95,191,127,.3)}
+.cal-c.l3{background:rgba(95,191,127,.38);border-color:rgba(95,191,127,.5)}
+.cal-c.l4{background:rgba(95,191,127,.58);border-color:rgba(95,191,127,.75)}
+.cal-c.l1 span,.cal-c.l2 span{color:#bfe3cb}
+.cal-c.l3 span,.cal-c.l4 span{color:#fff}
+.scale{display:flex;align-items:center;gap:6px;margin-top:14px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.scale i{width:18px;height:10px;border-radius:3px;display:inline-block}
+.dlist{margin-top:4px}
+.dl{display:grid;grid-template-columns:52px minmax(0,1fr) 34px;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #1F1F1F}
+.dl:last-child{border-bottom:none}
+.dd b{display:block;font-weight:500;font-size:14px;color:var(--white);line-height:1.2}
+.dd small{font-size:11.5px;color:var(--muted)}
+.slots{display:flex;flex-wrap:wrap;gap:6px}
+.slot{font-size:12.5px;color:#d9efe0;background:rgba(95,191,127,.12);border:1px solid rgba(95,191,127,.28);border-radius:8px;padding:3px 8px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dh{text-align:right;font-size:15px;color:var(--green);font-variant-numeric:tabular-nums}
+.dl.l1 .dh{color:#8fcfa3}
+footer{padding:44px 0 calc(44px + env(safe-area-inset-bottom));text-align:center}
+footer .fdot{width:6px;height:6px;background:var(--gold);border-radius:50%;margin:0 auto 16px}
+footer p{font-size:11px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+footer p.small{text-transform:none;letter-spacing:0;font-size:12px;margin-top:8px;color:#5E5E5E}
+
+@media(min-width:700px){
+  .kpis{grid-template-columns:repeat(4,1fr)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .ag{grid-template-columns:70px 1fr 140px}
+}
+</style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EPS6QQ2Z0C"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-EPS6QQ2Z0C');
+  </script>
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "yr5906jrg2");
+  </script>
+  <script src="/js/radar.js" defer></script>
+</head>
+<body>
+<div class="hero">
+  <div class="wrap">
+    <div class="brandbar"><div class="dot"></div><span>Agência Beleza na Capital</span></div>
+    <span class="label">Levantamento e análise BNC · Intense Salon</span>
+    <h1>Josiel, separamos <em>231 clientes</em> para voltar ao salão ainda em dezembro.</h1>
+    <p class="sub">A BNC analisou toda a base do salão no Trinks desde 2020 e a sua agenda de dezembro. Abaixo está o resumo, a sua agenda e as mensagens que vamos enviar em seu nome. <strong>Só precisamos que você aprove as mensagens.</strong></p>
+    <div class="metaline">
+      <div class="pill">Intense Salon · Águas Claras/DF</div>
+      <div class="pill">Levantamento de 08/12/2026</div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <span class="label">01 · O levantamento</span>
+    <h2>Clientes fiéis que pararam de vir</h2>
+    <p>Vieram <strong>3 vezes ou mais</strong>, estiveram no salão no <strong>último ano</strong> e hoje <strong>não têm horário marcado</strong>.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="n">231</div><div class="t">Clientes</div><div class="s">para chamar de volta</div><div class="bar"><i style="width:100%"></i></div></div>
+      <div class="kpi"><div class="n">173</div><div class="t">Sumidas</div><div class="s">mais de 6 meses sem vir</div><div class="bar"><i style="width:75%"></i></div></div>
+      <div class="kpi"><div class="n">58</div><div class="t">Atrasadas</div><div class="s">passaram do tempo de voltar</div><div class="bar"><i style="width:25%"></i></div></div>
+      <div class="kpi"><div class="n">R$ 393</div><div class="t">Por visita</div><div class="s">média que já gastaram</div><div class="bar"><i style="width:60%"></i></div></div>
+    </div>
+    <div class="callout">
+      <p>Juntas, essas clientes já fizeram <strong>1.794 visitas</strong> e deixaram <strong>R$ 705 mil</strong> no salão.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="label">02 · Sua agenda de dezembro</span>
+    <h2>Os horários livres, dia a dia</h2>
+    <p>Horas sem nada marcado com você, das 8h às 18h. Quanto mais verde, mais livre. É nesses horários que as clientes vão ser encaixadas.</p>
+    <div class="card">
+      <div class="cal"><div class="cal-h">D</div><div class="cal-h">S</div><div class="cal-h">T</div><div class="cal-h">Q</div><div class="cal-h">Q</div><div class="cal-h">S</div><div class="cal-h">S</div><div class="cal-c pad"></div><div class="cal-c pad"></div><div class="cal-c past"><b>1</b></div><div class="cal-c past"><b>2</b></div><div class="cal-c past"><b>3</b></div><div class="cal-c past"><b>4</b></div><div class="cal-c past"><b>5</b></div><div class="cal-c past"><b>6</b></div><div class="cal-c past"><b>7</b></div><div class="cal-c past"><b>8</b></div><div class="cal-c l4"><b>9</b><span>7h</span></div><div class="cal-c l1"><b>10</b><span>2h</span></div><div class="cal-c l1"><b>11</b><span>2h</span></div><div class="cal-c l1"><b>12</b><span>2h</span></div><div class="cal-c closed"><b>13</b><span>fech.</span></div><div class="cal-c l4"><b>14</b><span>8h</span></div><div class="cal-c l4"><b>15</b><span>8h</span></div><div class="cal-c l4"><b>16</b><span>8h</span></div><div class="cal-c l4"><b>17</b><span>9h</span></div><div class="cal-c l3"><b>18</b><span>6h</span></div><div class="cal-c l1"><b>19</b><span>3h</span></div><div class="cal-c closed"><b>20</b><span>fech.</span></div><div class="cal-c l4"><b>21</b><span>8h</span></div><div class="cal-c l3"><b>22</b><span>6h</span></div><div class="cal-c l2"><b>23</b><span>4h</span></div><div class="cal-c folga"><b>24</b><span>folga</span></div><div class="cal-c folga"><b>25</b><span>folga</span></div><div class="cal-c l4"><b>26</b><span>9h</span></div><div class="cal-c closed"><b>27</b><span>fech.</span></div><div class="cal-c l4"><b>28</b><span>10h</span></div><div class="cal-c l4"><b>29</b><span>9h</span></div><div class="cal-c folga"><b>30</b><span>folga</span></div><div class="cal-c folga"><b>31</b><span>folga</span></div></div>
+
+      <div class="scale">Horas livres por dia: menos <i style="background:rgba(95,191,127,.10)"></i><i style="background:rgba(95,191,127,.22)"></i><i style="background:rgba(95,191,127,.38)"></i><i style="background:rgba(95,191,127,.58)"></i> mais</div>
+    </div>
+    <div class="card">
+      <span class="idx">Horários livres de cada dia</span>
+      <div class="dlist"><div class="dl l4"><div class="dd"><b>09/12</b><small>qua</small></div><div><div class="slots"><span class="slot">8h20 às 12h</span><span class="slot">12h40 às 14h30</span><span class="slot">16h10 às 18h</span></div></div><div class="dh">7h</div></div><div class="dl l1"><div class="dd"><b>10/12</b><small>qui</small></div><div><div class="slots"><span class="slot">15h40 às 18h</span></div></div><div class="dh">2h</div></div><div class="dl l1"><div class="dd"><b>11/12</b><small>sex</small></div><div><div class="slots"><span class="slot">16h às 18h</span></div></div><div class="dh">2h</div></div><div class="dl l1"><div class="dd"><b>12/12</b><small>sáb</small></div><div><div class="slots"><span class="slot">16h às 18h</span></div></div><div class="dh">2h</div></div><div class="dl l4"><div class="dd"><b>14/12</b><small>seg</small></div><div><div class="slots"><span class="slot">8h20 às 12h30</span><span class="slot">13h20 às 15h</span><span class="slot">16h às 18h</span></div></div><div class="dh">8h</div></div><div class="dl l4"><div class="dd"><b>15/12</b><small>ter</small></div><div><div class="slots"><span class="slot">8h20 às 14h</span><span class="slot">16h às 18h</span></div></div><div class="dh">8h</div></div><div class="dl l4"><div class="dd"><b>16/12</b><small>qua</small></div><div><div class="slots"><span class="slot">10h às 18h</span></div></div><div class="dh">8h</div></div><div class="dl l4"><div class="dd"><b>17/12</b><small>qui</small></div><div><div class="slots"><span class="slot">8h20 às 13h</span><span class="slot">14h às 18h</span></div></div><div class="dh">9h</div></div><div class="dl l3"><div class="dd"><b>18/12</b><small>sex</small></div><div><div class="slots"><span class="slot">11h20 às 15h30</span><span class="slot">15h40 às 18h</span></div></div><div class="dh">6h</div></div><div class="dl l1"><div class="dd"><b>19/12</b><small>sáb</small></div><div><div class="slots"><span class="slot">15h20 às 18h</span></div></div><div class="dh">3h</div></div><div class="dl l4"><div class="dd"><b>21/12</b><small>seg</small></div><div><div class="slots"><span class="slot">9h20 às 11h</span><span class="slot">11h20 às 14h30</span><span class="slot">14h40 às 18h</span></div></div><div class="dh">8h</div></div><div class="dl l3"><div class="dd"><b>22/12</b><small>ter</small></div><div><div class="slots"><span class="slot">10h20 às 12h30</span><span class="slot">13h30 às 14h30</span><span class="slot">14h40 às 18h</span></div></div><div class="dh">6h</div></div><div class="dl l2"><div class="dd"><b>23/12</b><small>qua</small></div><div><div class="slots"><span class="slot">9h20 às 11h</span><span class="slot">16h às 18h</span></div></div><div class="dh">4h</div></div><div class="dl l4"><div class="dd"><b>26/12</b><small>sáb</small></div><div><div class="slots"><span class="slot">9h20 às 18h</span></div></div><div class="dh">9h</div></div><div class="dl l4"><div class="dd"><b>28/12</b><small>seg</small></div><div><div class="slots"><span class="slot">8h às 18h</span></div></div><div class="dh">10h</div></div><div class="dl l4"><div class="dd"><b>29/12</b><small>ter</small></div><div><div class="slots"><span class="slot">8h20 às 14h</span><span class="slot">14h40 às 18h</span></div></div><div class="dh">9h</div></div></div>
+
+    </div>
+    <p class="note">Leitura da agenda do Trinks em 08/12/2026, só com os horários de 1 hora ou mais sem nada marcado. Domingos fechados e dias 24, 25, 30 e 31 de folga.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="label">03 · Mensagens para aprovar</span>
+    <h2>Em seu nome, do seu WhatsApp</h2>
+    <p>Cada cliente recebe uma mensagem escrita para ela, a partir do que ela fez no salão e da última conversa com você no WhatsApp. Os dois textos abaixo são a base de tom. Sem promoção, com os valores normais do salão. Os exemplos usam o nome Ana.</p>
+    <div class="card">
+      <div class="mh"><span class="tag">Mensagem 1 · Para quem sumiu</span><b>173 clientes</b></div>
+      <div class="msg"><p>Oi, Ana! Tudo bem? Aqui é o Josiel, do Intense Salon. Faz um tempinho que você não aparece e senti sua falta por aqui! Já abrimos a agenda de dezembro e quis te avisar antes, porque fim de ano lota rápido. Ainda tenho horários bons para sua coloração, principalmente na segunda (14), terça (15), quarta (16) e quinta (17). Bora fechar o ano com o cabelo do jeito que você gosta? É só me responder com o melhor dia e horário que eu reservo pra você.</p><div class="who">Josiel · Intense Salon</div></div>
+    </div>
+    <div class="card">
+      <div class="mh"><span class="tag">Mensagem 2 · Para quem está atrasada</span><b>58 clientes</b></div>
+      <div class="msg"><p>Oi, Ana! Tudo bem? Aqui é o Josiel, do Intense Salon. Já abrimos a agenda de dezembro e quis te avisar antes, porque fim de ano lota rápido. Ainda tenho horários bons para suas mechas, principalmente na segunda (14), terça (15), quarta (16) e quinta (17). Quer que eu já reserve o seu? É só me responder com o melhor dia e horário.</p><div class="who">Josiel · Intense Salon</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="label">04 · Como vai ser o envio</span>
+    <h2>50 clientes por dia, todas em 5 dias</h2>
+    <p>Os envios saem pelo seu Painel WPP, com um intervalo entre uma mensagem e outra para proteger o seu WhatsApp.</p>
+    <div class="card steps">
+      <div class="dia"><span class="k">Dia 1</span><p><strong>50 clientes</strong> · as mais antigas e fiéis · oferece 14 a 17/12</p></div>
+      <div class="dia"><span class="k">Dia 2</span><p><strong>50 clientes</strong> · oferece 14 a 17/12</p></div>
+      <div class="dia"><span class="k">Dia 3</span><p><strong>50 clientes</strong> · oferece 21, 26, 28 e 29/12</p></div>
+      <div class="dia"><span class="k">Dia 4</span><p><strong>50 clientes</strong> · oferece 21, 26, 28 e 29/12</p></div>
+      <div class="dia"><span class="k">Dia 5</span><p><strong>31 clientes</strong> · oferece 21, 26, 28 e 29/12</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="label">05 · Sua aprovação</span>
+    <h2>As mensagens estão ok?</h2>
+    <div class="cta">
+      <h3>É só nos responder</h3>
+      <p>Com o seu ok, começamos os envios no dia seguinte.</p>
+      <div class="opt">
+        <div>Aprovo as duas mensagens</div>
+        <div>Aprovo, mas quero mudar: ...</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fdot"></div>
+    <p>Agência Beleza na Capital · belezanacapital.com.br</p>
+    <p class="small">Levantamento e análise de retorno de clientes · Intense Salon · dezembro de 2026</p>
+  </div>
+</footer>
+
+</body>
+</html>
