@@ -2,6 +2,11 @@
   "timezone": "America/Sao_Paulo",
   "source_description": "Horário do status Vercel success do primeiro deploy de produção que incluiu o artigo. Publicações agendadas usam o deploy de main, nunca o preview.",
   "articles": {
+    "conversoes-principais-secundarias-google-ads-salao": {
+      "published_at": "2026-12-11T11:40:54Z",
+      "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/FqqW46dXDC9Ys3tHA4iMH2xcwZvv",
+      "commit": "984b2a5d28f5730edafe8ef578ca98f81bf5f5cb"
+    },
     "nota-google-nao-muda-avaliacoes-salao": {
       "published_at": "2026-12-07T11:26:59Z",
       "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/D4jyai2PkLcEjgPveXXCxZjpfU3L",
