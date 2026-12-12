@@ -250,3 +250,5 @@ O Blog BNC reúne conteúdo educativo sobre captação, conversão e gestão par
 - [A nota do salão no Google não muda: o que conferir antes de reclamar](https://www.belezanacapital.com.br/blog/nota-google-nao-muda-avaliacoes-salao/): Recebeu avaliações novas, mas a nota do salão ficou igual? Veja como conferir a média, registrar a divergência e organizar um pedido de ajuda ao Google.
 
 - [Conversões principais e secundárias no Google Ads: o que revisar no salão](https://www.belezanacapital.com.br/blog/conversoes-principais-secundarias-google-ads-salao/): Entenda quais ações orientam os anúncios do salão e como revisar as metas de conversão com a agência sem confundir cliques com agendamentos.
+
+- [Google Ads gastou mais que o orçamento diário do salão: o que conferir](https://www.belezanacapital.com.br/blog/google-ads-gastou-mais-orcamento-diario-salao/): Entenda por que o gasto diário do Google Ads pode variar e como conferir limites, alterações de orçamento e custo faturado da campanha do salão.
