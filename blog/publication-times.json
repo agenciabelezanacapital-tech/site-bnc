@@ -2,6 +2,11 @@
   "timezone": "America/Sao_Paulo",
   "source_description": "Horário do status Vercel success do primeiro deploy de produção que incluiu o artigo. Publicações agendadas usam o deploy de main, nunca o preview.",
   "articles": {
+    "google-ads-gastou-mais-orcamento-diario-salao": {
+      "published_at": "2026-12-12T11:36:17Z",
+      "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/9eU2jwPZwY79dWR42jRxTHjfR819",
+      "commit": "de666557e345672bf5ea99fe279ce79f27c41bef"
+    },
     "conversoes-principais-secundarias-google-ads-salao": {
       "published_at": "2026-12-11T11:40:54Z",
       "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/FqqW46dXDC9Ys3tHA4iMH2xcwZvv",
