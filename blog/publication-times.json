@@ -2,6 +2,11 @@
   "timezone": "America/Sao_Paulo",
   "source_description": "Horário do status Vercel success do primeiro deploy de produção que incluiu o artigo. Publicações agendadas usam o deploy de main, nunca o preview.",
   "articles": {
+    "anuncio-reprovado-google-ads-salao": {
+      "published_at": "2026-12-13T11:59:11Z",
+      "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/79Yx87xkxCWaPCQcKC44cHCTE5he",
+      "commit": "6066685c488a243fd5c72c495cf46f978348f192"
+    },
     "google-ads-gastou-mais-orcamento-diario-salao": {
       "published_at": "2026-12-12T11:36:17Z",
       "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/9eU2jwPZwY79dWR42jRxTHjfR819",
