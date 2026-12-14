@@ -254,3 +254,5 @@ O Blog BNC reúne conteúdo educativo sobre captação, conversão e gestão par
 - [Google Ads gastou mais que o orçamento diário do salão: o que conferir](https://www.belezanacapital.com.br/blog/google-ads-gastou-mais-orcamento-diario-salao/): Entenda por que o gasto diário do Google Ads pode variar e como conferir limites, alterações de orçamento e custo faturado da campanha do salão.
 
 - [Anúncio do salão reprovado no Google Ads: como corrigir e acompanhar](https://www.belezanacapital.com.br/blog/anuncio-reprovado-google-ads-salao/): Veja como identificar o motivo da reprovação, organizar a correção e acompanhar uma contestação do anúncio do salão sem perder o histórico.
+
+- [Como cadastrar os serviços do salão no Perfil da Empresa no Google](https://www.belezanacapital.com.br/blog/cadastrar-servicos-perfil-google-salao/): Organize nomes, descrições e preços dos serviços do salão no Google e mantenha o cadastro alinhado com o que a recepção realmente oferece.
