@@ -2,6 +2,11 @@
   "timezone": "America/Sao_Paulo",
   "source_description": "Horário do status Vercel success do primeiro deploy de produção que incluiu o artigo. Publicações agendadas usam o deploy de main, nunca o preview.",
   "articles": {
+    "localizacao-errada-google-maps-salao": {
+      "published_at": "2026-12-15T11:12:32Z",
+      "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/29JBSPSHWx1JM5AdsXLXDUvdgtQZ",
+      "commit": "dc39e8b59fa4419d7620c58c8191d290d2c53507"
+    },
     "cadastrar-servicos-perfil-google-salao": {
       "published_at": "2026-12-14T11:20:32Z",
       "source": "https://vercel.com/beleza-na-capitals-projects/site-bnc/AVroqqoeE16fi9r2ihwYCZgGxsPz",
