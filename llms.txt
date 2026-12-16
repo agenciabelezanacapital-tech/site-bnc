@@ -258,3 +258,5 @@ O Blog BNC reúne conteúdo educativo sobre captação, conversão e gestão par
 - [Como cadastrar os serviços do salão no Perfil da Empresa no Google](https://www.belezanacapital.com.br/blog/cadastrar-servicos-perfil-google-salao/): Organize nomes, descrições e preços dos serviços do salão no Google e mantenha o cadastro alinhado com o que a recepção realmente oferece.
 
 - [Localização do salão errada no Google Maps: como corrigir](https://www.belezanacapital.com.br/blog/localizacao-errada-google-maps-salao/): Saiba distinguir endereço incorreto, alfinete fora do lugar e erro de rota no Google Maps, com um roteiro de conferência para a recepção.
+
+- [Desempenho do salão no Google: como interpretar chamadas, rotas e cliques](https://www.belezanacapital.com.br/blog/desempenho-perfil-google-salao/): Entenda o que as métricas do Perfil da Empresa mostram e monte uma análise prática sem confundir interações no Google com clientes agendados.
